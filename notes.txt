@@ -1,0 +1,18 @@
+Dataset used: iris.csv
+
+Task: K-Means Clustering
+
+Objective: To group iris flower data into clusters using K-Means clustering.
+
+Steps performed:
+1. Loaded iris dataset
+2. Removed target column
+3. Standardized numerical features
+4. Applied elbow method to determine optimal clusters
+5. Selected K = 3 clusters
+6. Trained K-Means model
+7. Generated cluster labels
+8. Visualized clusters using scatter plot
+9. Saved clustered output
+
+Output: K-Means clustering completed successfully with 3 clusters.

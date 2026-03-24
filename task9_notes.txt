@@ -1,0 +1,21 @@
+Dataset used: sentiment_dataset.csv
+
+Task: Neural Networks with TensorFlow/Keras
+
+Objective:
+To classify sentiment text using a feed-forward neural network.
+
+Steps performed:
+1. Loaded sentiment dataset
+2. Encoded target labels
+3. Tokenized text data
+4. Converted text into padded sequences
+5. Built neural network architecture using Embedding, Flatten, Dense layers
+6. Compiled model using Adam optimizer
+7. Trained model using backpropagation
+8. Evaluated model accuracy
+9. Generated predictions
+10. Visualized training and validation loss
+
+Output:
+Neural network classification completed successfully.

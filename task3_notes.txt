@@ -1,0 +1,8 @@
+Dataset used: iris.csv
+Model: KNN Classifier
+K value used: 3
+Metrics:
+1. Accuracy
+2. Confusion Matrix
+3. Precision / Recall
+4. K comparison completed
